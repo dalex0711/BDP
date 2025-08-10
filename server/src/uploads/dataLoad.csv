@@ -1,0 +1,19 @@
+ID de la Transacción,Fecha y Hora de la Transacción,Monto de la Transacción,Estado de la Transacción,Tipo de Transacción,id_cliente,Nombre del Cliente,Número de Identificación,Dirección,Teléfono,Correo Electrónico,Plataforma Utilizada,Número de Factura,Periodo de Facturación,Monto Facturado,Monto Pagado
+TXN001,2024-06-01 10:00:00,38940,Pendiente,Pago de Factura,1,Angel Daniel,149186547,"USNS Davis
+FPO AP 78518",(873)222-2692x09480,rmiller@boyer.com,Nequi,FAC7068,2024-06,39940,0
+TXN002,2024-07-09 12:00:00,75145,Pendiente,Pago de Factura,2,Matthew Wilson,475925688,"42023 Barrett Path Suite 281
+Jeremyborough, OH 72889",(264)225-7425,matthew15@ramirez.com,Daviplata,FAC6577,2024-06,76145,75145
+TXN003,2024-06-13 10:00:00,179217,Fallida,Pago de Factura,3,Jennifer Phelps,112231541,"392 Smith Corners Apt. 737
+East Angeltown, MO 64086",248.695.2117,echristian@hotmail.com,Daviplata,FAC5707,2024-06,179217,179217
+TXN004,2024-07-26 13:00:00,51767,Fallida,Pago de Factura,4,Jonathan Cook,708283326,"657 Landry Way Suite 966
+Robinsonfurt, CA 22461",0756633727,zjones@yahoo.com,Daviplata,FAC7188,2024-07,52267,51767
+TXN005,2024-07-28 06:00:00,156501,Completada,Pago de Factura,5,Lindsay Garcia,959234562,"906 Justin Locks Apt. 838
+Port Timothyview, AR 68865",001-158-358-0277,juliamatthews@carpenter.com,Daviplata,FAC7289,2024-06,157001,156501
+TXN006,2024-07-16 21:00:00,32428,Completada,Pago de Factura,6,Eric Klein,243553915,"0571 Carroll Cliffs
+Davisstad, WI 00721",9179003714,acostajoshua@hotmail.com,Nequi,FAC2190,2024-07,33428,32428
+TXN007,2024-07-26 22:00:00,75301,Pendiente,Pago de Factura,7,Ashley Adams,7005498,"660 Marcus Camp Suite 262
+Port Stevenmouth, NC 10819",(224)273-1751x2329,elambert@cook.info,Daviplata,FAC6207,2024-07,75801,0
+TXN008,2024-06-17 16:00:00,16870,Pendiente,Pago de Factura,8,Meghan Nguyen,724330039,"259 Jared Manor
+Brownville, AZ 52844",767.278.8207,hhughes@randolph-ingram.com,Nequi,FAC1691,2024-07,17870,16870
+TXN009,2024-07-10 23:00:00,21794,Fallida,Pago de Factura,9,Ryan Richards,643387222,"695 Francis Cliffs
+Port Bryantown, VT 33873",001-398-345-1521x215,phillipcarter@hotmail.com,Nequi,FAC4680,2024-06,22294,21794
